@@ -98,81 +98,83 @@
                 src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c4f0647a-fc23-45b8-b62d-115211e3b914/dgi1qug-7cd55097-78ea-41e9-b7c6-5113d2f9fdf8.png/v1/fill/w_99,h_56/fanblog_fanstamp_4_by_kichirulz_dgi1qug-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTYiLCJwYXRoIjoiXC9mXC9jNGYwNjQ3YS1mYzIzLTQ1YjgtYjYyZC0xMTUyMTFlM2I5MTRcL2RnaTFxdWctN2NkNTUwOTctNzhlYS00MWU5LWI3YzYtNTExM2QyZjlmZGY4LnBuZyIsIndpZHRoIjoiPD05OSJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.pBwrtsM2f3JfgaigmyBj8xtKALkuioyx7RyXKAgchr8">
         </a>
     </marquee>
+
+
+    <style type="text/less">
+        .buttons-section {
+            display: grid;
+            grid-template-columns: repeat(5, auto);
+            gap: var(--halfgap);
+
+            width: fit-content;
+            margin: 0 auto;
+
+            justify-content: start;
+            margin-top: 1rem;
+
+            img {
+                border-radius: 0;
+
+                &:hover {
+                    transform: var(--hovertrans);
+                }
+            }
+        }
+
+        .themes-section img:hover {
+            transform: var(--hovertrans);
+        }
+
+        .platforms img:hover {
+            transform: var(--hovertrans);
+        }
+
+        .scrolling-buttons-container {
+            width: 100%;
+            /*overflow: hidden;*/
+            position: relative;
+            background: var(--base);
+            background-size: var(--cardbgsize);
+            padding: 0.5rem 0.6rem;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            box-shadow: var(--cardshadow);
+            border: var(--cardborder);
+        }
+
+        body[data-theme="snow"] .scrolling-buttons-container::before {
+            content: "";
+            position: absolute;
+            inset: calc(-1 * var(--cardborderwidth) - 4px);
+            top: calc(-1 * var(--cardborderwidth) - 10px);
+            background: url("/assets/topsnow.png") top center / 100% auto no-repeat;
+            z-index: 100;
+            pointer-events: none;
+        }
+
+        .scrolling-buttons-container img,
+        .buttons-section img,
+        .theme-buttons img {
+            image-rendering: pixelated;
+        }
+
+        .buttoncont img,
+        .buttons-section img {
+            width: 88px;
+            height: 31px;
+        }
+
+        .blinkiecont img {
+            width: 150px;
+            height: 20px;
+        }
+
+        .stampcont img {
+            width: 99px;
+            height: 56px;
+        }
+    </style>
+
 </div>
-
-<style>
-    .buttons-section {
-        display: grid;
-        grid-template-columns: repeat(5, auto);
-        gap: var(--halfgap);
-
-        width: fit-content;
-        margin: 0 auto;
-
-        justify-content: start;
-        margin-top: 1rem;
-    }
-
-    .buttons-section img {
-        border-radius: 0;
-    }
-
-    .buttons-section img:hover {
-        transform: var(--hovertrans);
-    }
-
-    .themes-section img:hover {
-        transform: var(--hovertrans);
-    }
-
-    .platforms img:hover {
-        transform: var(--hovertrans);
-    }
-
-    .scrolling-buttons-container {
-        width: 100%;
-        /*overflow: hidden;*/
-        position: relative;
-        background: var(--base);
-        background-size: var(--cardbgsize);
-        padding: 0.5rem 0.6rem;
-        box-sizing: border-box;
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-        box-shadow: var(--cardshadow);
-        border: var(--cardborder);
-    }
-
-    body[data-theme="snow"] .scrolling-buttons-container::before {
-        content: "";
-        position: absolute;
-        inset: calc(-1 * var(--cardborderwidth) - 4px);
-        top: calc(-1 * var(--cardborderwidth) - 10px);
-        background: url("/assets/topsnow.png") top center / 100% auto no-repeat;
-        z-index: 100;
-        pointer-events: none;
-    }
-
-    .scrolling-buttons-container img,
-    .buttons-section img,
-    .theme-buttons img {
-        image-rendering: pixelated;
-    }
-
-    .buttoncont img,
-    .buttons-section img {
-        width: 88px;
-        height: 31px;
-    }
-
-    .blinkiecont img {
-        width: 150px;
-        height: 20px;
-    }
-
-    .stampcont img {
-        width: 99px;
-        height: 56px;
-    }
-</style>

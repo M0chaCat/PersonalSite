@@ -15,28 +15,28 @@
         <a href="https://github.com/M0chaCat/ai-redirect" class="project-item">AI-Redirect</a>
     </div>
 
-    <style>
+    <style type="text/less">
         .projects-grid {
             display: grid;
             /*grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
             gap: var(--halfgap);
             margin-top: 1rem;
-        }
 
-        .project-item {
-            background-color: var(--surface0);
-            padding: 0.5rem;
-            padding-left: 1rem;
-            border-radius: 0;
-            text-decoration: none;
-            color: var(--text);
-            border: var(--buttonborder);
-            box-shadow: var(--buttonshadow);
-        }
+            .project-item {
+                background-color: var(--surface0);
+                padding: 0.5rem;
+                padding-left: 1rem;
+                border-radius: 0;
+                text-decoration: none;
+                color: var(--text);
+                border: var(--buttonborder);
+                box-shadow: var(--buttonshadow);
 
-        .project-item:hover {
-            transform: var(--hovertrans);
-            background-color: var(--surface1);
+                &:hover {
+                    transform: var(--hovertrans);
+                    background-color: var(--surface1);
+                }
+            }
         }
 
         body[data-theme="snow"] #creations::before {

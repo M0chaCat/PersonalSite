@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Nunito:ital,wght@0,200..1000;1,200..1000&&family=Schoolbell&ddisplay=swap');
 
-@import url('/Styles/themes.css');
-@import url('/Styles/scrollbar.css');
-@import url('/Styles/mobile.css');
+@import url('/Less/themes.less');
+@import url('/Less/scrollbar.less');
+@import url('/Less/mobile.less');
 
 @font-face {
     font-family: nasinnanpa;
@@ -34,28 +34,14 @@
     src: url("https://artifyber.xyz/fonts/Righteous-Regular.woff") format('woff');
 }
 
-button:hover,
-a img:hover,
-a:hover,
-clickable:hover {
-    cursor: var(--cursor2) 0 0, auto;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    cursor: var(--cursor1) 0 0, auto;
-}
-
 body {
-    font-family: var(--font);
-    background-color: var(--mantle);
-    background-image: var(--bg);
-    background-position: var(--bgshift) center;
-    background-size: var(--bgsize);
+    font-family: @font;
+    background-color: @mantle;
+    background-image: @bg;
+    background-position: @bgshift center;
+    background-size: @bgsize;
     background-repeat: no-repeat;
-    color: var(--text);
+    color: @text;
     line-height: 1.6;
     image-rendering: pixelated;
 }
@@ -70,16 +56,47 @@ body {
     height: 0;
 }
 
+a {
+    color: @blue;
+}
+
+button:hover,
+a img:hover,
+a:hover,
+clickable:hover {
+    cursor: @cursor2 0 0, auto;
+}
+
 * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: @cursor1 0 0, auto;
     scrollbar-width: none;
 }
 
-a {
-    color: var(--blue);
+hr {
+    border: 0;
+    border-top-width: 0px;
+    border-top-style: none;
+    border-top-color: currentcolor;
+    border-top: 2px dashed @surface0;
 }
 
-/* Fox Oneko */
-div[id*=oneko] {
+h1 {
+    color: @mauve;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.divider {
+    width: 2px;
+    border-left: @cardborder;
+}
+
+
+[id*="oneko"] {
     background-image: url('./assets/fox.png') !important;
 }
 
@@ -93,48 +110,49 @@ div[id*=oneko] {
     gap: 2rem;
 }
 
-.content-columns {
-    display: flex;
-    gap: var(--cardpadding);
-    flex-wrap: wrap;
-}
-
 .column,
 .sidecolumn {
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: var(--cardpadding);
+    gap: @cardpadding;
 }
 
 .column {
     min-width: 600px;
+    margin-top: 0rem;
 }
 
 .sidecolumn {
     max-width: 400px;
 }
 
+.content-columns {
+    display: flex;
+    gap: @cardpadding;
+    flex-wrap: wrap;
+}
+
 .card {
     position: relative;
-    background: var(--base);
-    background-size: var(--cardbgsize);
+    background: @base;
+    background-size: @cardbgsize;
     border-radius: 0;
-    padding: var(--cardpadding);
-    box-shadow: var(--cardshadow);
-    border: var(--cardborder);
-    border-image: var(--cardborderimage);
+    padding: @cardpadding;
+    box-shadow: @cardshadow;
+    border: @cardborder;
+    border-image: @cardborderimage;
     overflow: visible;
 }
 
 .thin-card {
-    background: var(--base);
-    background-size: var(--cardbgsize);
+    background: @base;
+    background-size: @cardbgsize;
     border-radius: 0;
     padding: 1rem;
-    box-shadow: var(--cardshadow);
-    border: var(--cardborder);
-    border-image: var(--cardborderimage);
+    box-shadow: @cardshadow;
+    border: @cardborder;
+    border-image: @cardborderimage;
     overflow: visible;
     position: relative
 }
@@ -152,25 +170,6 @@ div[id*=oneko] {
     text-align: center;
 }
 
-.divider {
-    width: 2px;
-    border-left: var(--cardborder);
-}
-
-body hr {
-    border: 0;
-    border-top-width: 0px;
-    border-top-style: none;
-    border-top-color: currentcolor;
-    border-top: 2px dashed var(--surface0);
-}
-
-h1 {
-    color: var(--mauve);
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-}
-
 .buttons-section a {
     height: 31px;
 }
@@ -179,29 +178,25 @@ h1 {
 .section-title img {
     display: inline-block;
     transition: transform 0.15s ease;
-}
 
-.hover-text .letter:hover,
-.section-title img:hover {
-    transform: var(--titlehovertrans);
+    &:hover {
+        transform: @titlehovertrans;
+    }
 }
 
 .section-title {
-    color: var(--pink);
-    margin-bottom: var(--cardpadding);
+    color: @pink;
+    margin-bottom: @cardpadding;
     justify-content: center;
     display: flex;
     align-items: center;
-}
-
-.column .section-title {
     margin-top: 0rem;
-}
 
-.section-title img {
-    image-rendering: pixelated;
-    margin-top: 4px;
-    margin-right: 6px;
+    img {
+        image-rendering: pixelated;
+        margin-top: 4px;
+        margin-right: 6px;
+    }
 }
 
 #killjs {
@@ -220,14 +215,14 @@ h1 {
   font-size:17px;
   z-index:99;
   cursor:pointer;
-  padding:20px
-}
+  padding:20px;
 
-#killjs p {
-    margin: 0 0 1.5em;
-}
+  p {
+      margin: 0 0 1.5em;
+  }
 
-#killjs a {
-  cursor:help;
-  color:#fff
+  a {
+      cursor:help;
+      color:#fff;
+  }
 }

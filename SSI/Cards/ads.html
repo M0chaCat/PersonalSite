@@ -11,21 +11,21 @@
     </div>
 </div>
 
-<style>
+<style type="text/less">
     .ad {
         display: flex;
         justify-content: center;
         align-items: center;
+
+        iframe, img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            height: auto;
+            border: 0;
+        }
     }
 
-    .ad iframe,
-    .ad img {
-        width: 100%;
-        aspect-ratio: 1 / 1;
-        height: auto;
-        border: 0;
-    }
-
+    .ad
     .imglink {
         image-rendering: pixelated;
     }

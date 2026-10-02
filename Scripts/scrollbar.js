@@ -73,6 +73,10 @@ export function createScrollbar(container) {
     const clientHeight = body.clientHeight;
     const scrollHeight = body.scrollHeight;
 
+    if (clientHeight <= 0 || scrollHeight <= 0) {
+      return;
+    }
+
     const ratio = clientHeight / scrollHeight;
 
     if (ratio >= 1) {
@@ -99,37 +103,48 @@ export function createScrollbar(container) {
       return;
     }
 
-    // --- added classic DOM structure support ---
     const p = state.wrapper.querySelectorAll(":scope > div");
 
-    state.upButton = state.wrapper.querySelector(".scroll-up") || p[0];
-    state.thumb = state.wrapper.querySelector(".classic-scrollbar__bar-thumb") || p[1];
-    state.downButton = state.wrapper.querySelector(".scroll-down") || p[2];
+    state.upButton =
+      state.wrapper.querySelector(".scroll-up") || p[0];
+
+    state.thumb =
+      state.wrapper.querySelector(".classic-scrollbar__bar-thumb") || p[1];
+
+    state.downButton =
+      state.wrapper.querySelector(".scroll-down") || p[2];
 
     if (!state.thumb) {
       console.error("Scrollbar init failed (missing thumb):", state);
       return;
     }
 
-    // scroll binding
     state.body.addEventListener("scroll", updateThumbPosition);
 
-    // buttons
     state.upButton?.addEventListener("click", scrollUp);
     state.downButton?.addEventListener("click", scrollDown);
 
-    // drag
     state.thumb.addEventListener("mousedown", startDrag);
     document.addEventListener("mousemove", drag);
     document.addEventListener("mouseup", stopDrag);
 
-    // --- added from classic snippet ---
-    state.thumb.addEventListener("mousemove", (v) => {
-      const y = v.clientY - state.thumb.getBoundingClientRect().top;
-      state.thumb.style.setProperty("--Jscrollbar-pos", `${y}px`);
+    state.thumb.addEventListener("mousemove", (event) => {
+      const y =
+        event.clientY -
+        state.thumb.getBoundingClientRect().top;
+
+      state.thumb.style.setProperty(
+        "--Jscrollbar-pos",
+        `${y}px`
+      );
     });
 
-    updateThumbPosition();
+    const resizeObserver = new ResizeObserver(() => {
+      refresh();
+    });
+
+    resizeObserver.observe(state.body);
+
     refresh();
   })();
 

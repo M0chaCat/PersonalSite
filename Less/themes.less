@@ -1,0 +1,86 @@
+@import url('/Less/themes/mocha.less');
+@import url('/Less/themes/okc.less');
+@import url('/Less/themes/glen.less');
+@import url('/Less/themes/hypr.less');
+@import url('/Less/themes/wellsoon.less');
+@import url('/Less/themes/snow.less');
+
+// default theme
+:root {
+    --base: #1e1e2e;
+    --mantle: #181825;
+    --crust: #11111b;
+
+    --text: #cdd6f4;
+    --subtext1: #bac2de;
+
+    --surface0: #313244;
+    --surface1: #45475a;
+    --surface2: #585b70;
+
+    --pink: #f5c2e7;
+    --mauve: #cba6f7;
+    --red: #f38ba8;
+    --lavender: #b4befe;
+    --blue: #89b4fa;
+
+    --cardbgsize: 100% 100%;
+    --bg: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/assets/compr/city.jpg");
+    --bgsize: cover;
+    --bgshift: center;
+    --font: "Fredokaa", "nasinnanpa", sans-serif;
+    --cursor1: url("./assets/niko1.gif");
+    --cursor2: url("./assets/niko2.gif");
+    --biobullets: url("./assets/bullets/pink-paw.gif");
+
+    --cardpadding: 1rem;
+    --cardshadow: 15px 20px 20px rgba(0, 0, 0, 0.6);
+    --cardborder: 1px solid var(--surface0);
+    --cardborderwidth: 1px;
+    --cardborderimage: none;
+    --buttonborder: 1px solid var(--surface1);
+    --buttonshadow: 0;
+    --halfgap: calc(var(--cardpadding)/2);
+
+    --hovertrans: translateY(-2px);
+    --titlehovertrans: translateY(-4px) rotate(0.05turn);
+}
+
+// sync less vars and theme vars
+@base: var(--base);
+@mantle: var(--mantle);
+@crust: var(--crust);
+
+@text: var(--text);
+@subtext1: var(--subtext1);
+
+@surface0: var(--surface0);
+@surface1: var(--surface1);
+@surface2: var(--surface2);
+
+@pink: var(--pink);
+@mauve: var(--mauve);
+@red: var(--red);
+@lavender: var(--lavender);
+@blue: var(--blue);
+
+@cardbgsize: var(--cardbgsize);
+@bg: var(--bg);
+@bgsize: var(--bgsize);
+@bgshift: var(--bgshift);
+@font: var(--font);
+@cursor1: var(--cursor1);
+@cursor2: var(--cursor2);
+@biobullets: var(--biobullets);
+
+@cardpadding: var(--cardpadding);
+@cardshadow: var(--cardshadow);
+@cardborder: var(--cardborder);
+@cardborderwidth: var(--cardborderwidth);
+@cardborderimage: var(--cardborderimage);
+@buttonborder: var(--buttonborder);
+@buttonshadow: var(--buttonshadow);
+@halfgap: var(--halfgap);
+
+@hovertrans: var(--hovertrans);
+@titlehovertrans: var(--titlehovertrans);
