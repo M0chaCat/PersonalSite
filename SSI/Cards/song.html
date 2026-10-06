@@ -1,61 +1,74 @@
-<div class="thin-card now-playing" id="now-playing" style="text-align: center; padding-bottom: 30px;">
-    <div class="section-title"><img src="/assets/cd.png" height="16" width="22.5">
-        <h3 class="hover-text">wat i am jamming to!!</h3>
+<section class="thin-card-seperated" id="now-playing">
+    <div class="thin-card-tab">
+        <div class="section-title"><img src="/assets/cd.png" height="16" width="22.5">
+            <h3 class="hover-text">wat i am jamming to!!</h3>
+        </div>
     </div>
 
-    <div class="track">
-        <img id="track-img" src="/assets/placeholder-albumart.png" alt="Album art">
+    <div class="thin-card tab-subject">
+        <div class="track">
+            <img id="track-img" src="/assets/placeholder-albumart.png" alt="Album art">
 
-        <div class="track-info">
-            <div id="track-title" class="track-title">Loading...</div>
-            <div id="track-artist" class="track-artist">Loading...</div>
-            <div id="track-time" class="track-time">I said loading!!</div>
+            <div class="track-info">
+                <div id="track-title" class="track-title">Loading...</div>
+                <div id="track-artist" class="track-artist">Loading...</div>
+                <div id="track-time" class="track-time">I said loading!!</div>
+            </div>
         </div>
     </div>
 
     <style type="text/less">
-        .now-playing .track {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
+        #now-playing .tab-subject {
+            border-top: none;
         }
 
-        .track {
-            justify-content: center;
-            text-align: left;
-
-            img {
-                width: 90px;
-                aspect-ratio: 1 / 1;
-                object-fit: cover;
-
-                &:hover {
-                    transform: var(--hovertrans);
-                }
+        #now-playing {
+            .thin-card {
+                text-align: center;
+                padding-bottom: 30px;
             }
 
-            .track-info {
+            .track {
                 display: flex;
-                flex-direction: column;
-            }
+                gap: 1rem;
+                align-items: center;
 
-            .track-title {
-                font-weight: bold;
-            }
+                justify-content: center;
+                text-align: left;
 
-            .track-artist {
-                opacity: 0.8;
-                font-size: 0.95em;
-            }
+                img {
+                    width: 90px;
+                    aspect-ratio: 1 / 1;
+                    object-fit: cover;
 
-            .track-time {
-                opacity: 0.6;
-                font-size: 0.8em;
-            }
+                    &:hover {
+                        transform: var(--hovertrans);
+                    }
+                }
 
-            #now-playing-game {
-                display: none;
+                .track-info {
+                    display: flex;
+                    flex-direction: column;
+                }
+
+                .track-title {
+                    font-weight: bold;
+                }
+
+                .track-artist {
+                    opacity: 0.8;
+                    font-size: 0.95em;
+                }
+
+                .track-time {
+                    opacity: 0.6;
+                    font-size: 0.8em;
+                }
+
+                #now-playing-game {
+                    display: none;
+                }
             }
         }
     </style>
-</div>
+</section>

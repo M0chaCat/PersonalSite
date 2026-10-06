@@ -26,8 +26,7 @@ function timeAgo(iso) {
 }
 
 export async function updateNowPlayingGame(makeUrl) {
-  const nowPlayingGame =
-    document.getElementById("now-playing-game");
+  const nowPlayingGame = document.getElementById("now-playing-game");
 
   try {
     const res = await fetch(

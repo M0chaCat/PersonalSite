@@ -41,3 +41,19 @@ body[data-theme="okcomputer"] {
 .okcbutton:hover {
     cursor: url("./assets/okcursor2.png") 0 0, auto !important;
 }
+
+body[data-theme="okcomputer"] {
+    .thin-card-seperated {
+        background: var(--base);
+        box-shadow: var(--cardshadow);
+        border: var(--cardborder);
+        border-image: var(--cardborderimage);
+
+        .thin-card, .thin-card-tab {
+            background: unset;
+            box-shadow: unset;
+            border: unset;
+            border-image: unset;
+        }
+    }
+}

@@ -41,3 +41,19 @@ body[data-theme="glen"] {
 .glenbutton:hover {
     cursor: url("./assets/niko2.gif") 0 0, auto !important;
 }
+
+body[data-theme="glen"] {
+    .thin-card-seperated {
+        background: var(--base);
+        box-shadow: var(--cardshadow);
+        border: var(--cardborder);
+        border-image: var(--cardborderimage);
+
+        .thin-card, .thin-card-tab {
+            background: unset;
+            box-shadow: unset;
+            border: unset;
+            border-image: unset;
+        }
+    }
+}

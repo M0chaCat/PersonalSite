@@ -63,9 +63,11 @@ export function sendThemeToIframe() {
   );
 }
 
-export function setTheme(theme) {
+export function setTheme(theme, tabbed = false) {
   document.body.setAttribute("data-theme", theme);
+  document.body.setAttribute("data-tabbed", tabbed ? "true" : "false");
   localStorage.setItem("theme", theme);
+  localStorage.setItem("tabbed", tabbed ? "true" : "false");
 
   sendThemeToIframe();
 
@@ -138,7 +140,8 @@ window.setTheme = setTheme;
 
 export function loadTheme() {
   const theme = localStorage.getItem("theme") ?? "mocha";
-  setTheme(theme);
+  const tabbed = localStorage.getItem("tabbed") === "true";
+  setTheme(theme, tabbed);
 }
 
 if (iframe) {

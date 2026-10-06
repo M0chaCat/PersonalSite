@@ -42,3 +42,19 @@ body[data-theme="wellsoon"] {
 .wellsoonbutton:hover {
     cursor: url("./assets/wellsoon-cursor0.png") 0 0, auto !important;
 }
+
+body[data-theme="wellsoon"] {
+    .thin-card-seperated {
+        background: var(--base);
+        box-shadow: var(--cardshadow);
+        border: var(--cardborder);
+        border-image: var(--cardborderimage);
+
+        .thin-card, .thin-card-tab {
+            background: unset;
+            box-shadow: unset;
+            border: unset;
+            border-image: unset;
+        }
+    }
+}

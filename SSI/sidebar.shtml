@@ -30,6 +30,227 @@
     <!-- #include virtual="/SSI/PuzzleCards/obel1.html" not ready yet :3-->
 </div>
 
-<style>
+<style type="text/less">
+    body[data-tabbed="true"] {
+        .thin-card-tab {
+            padding: 0.5rem;
+        }
 
+        #sitemap {
+            margin-top: 0;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+                width: 150px;
+                transform: translateY(1.5px);
+                border-bottom: none;
+            }
+        }
+
+        #mysocials {
+            display: flex;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+                width: 140px;
+                transform: translateY(1px);
+                border-bottom: none;
+            }
+        }
+
+        #now-playing {
+            .tab-subject {
+                border-top: var(--cardborder);
+                padding-top: 30px;
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+
+                width: 260px;
+                transform: translateY(1px);
+                border-bottom: none;
+
+            }
+        }
+
+        #game {
+            position: relative;
+            margin-top: -45px;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+                padding-top: 50px;
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+
+                width: 245px;
+                transform: translateY(1px);
+                border-bottom: none;
+
+                position: relative;
+            }
+        }
+
+        #contr-count {
+            display: flex;
+            flex-direction: column;
+            margin-top: 0;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+                width: 190px;
+                transform: translateY(1px);
+                border-bottom: none;
+            }
+        }
+
+        #themes {
+            margin-top: 0;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+                width: 150px;
+                transform: translateY(1px);
+                border-bottom: none;
+            }
+        }
+
+        #buttoncode {
+            margin-top: 0;
+
+            .tab-subject {
+                border-top: var(--cardborder);
+            }
+
+            .thin-card-tab {
+                z-index: 1;
+                width: 170px;
+                transform: translateY(1px);
+                border-bottom: none;
+            }
+        }
+    }
+
+    body[data-theme="mocha"] {
+        #mysocials {
+            .thin-card {
+                order: 1;
+            }
+
+            .thin-card-tab {
+                order: 2;
+
+                transform: translateY(-1px);
+
+                border-top: none;
+
+                border-bottom: var(--cardborder);
+            }
+        }
+
+        #now-playing {
+            position: relative;
+            margin-top: -45px;
+
+            .thin-card-tab {
+                width: 245px;
+
+                position: relative;
+                left: 155px;
+            }
+        }
+
+        #game {
+            position: relative;
+            margin-top: -45px;
+        }
+
+        #contr-count {
+            display: flex;
+            flex-direction: column;
+
+            .thin-card {
+                order: 1;
+            }
+
+            .thin-card-tab {
+                order: 2;
+
+                width: 170px;
+                transform: translateY(-1px);
+                border-top: none;
+
+                border-bottom: var(--cardborder);
+            }
+        }
+
+        #themes {
+            .thin-card-tab {
+                width: 170px;
+            }
+        }
+
+        #webrating {
+            position: relative;
+
+            width: 215px;
+            height: 150px;
+
+            left: 185px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin-top: -45px;
+            margin-bottom: -50px;
+        }
+    }
+
+    body[data-theme="hypr"] {
+        .thin-card-tab {
+            transform: translateY(2.5px) !important;
+        }
+
+        #contr-count {
+            margin-bottom: 90px;
+        }
+
+        #webrating {
+            position: relative;
+
+            width: 220px;
+            height: 130px;
+
+            left: 160px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin-top: -45px;
+            margin-bottom: -50px;
+
+            transform: translateY(-21.3px) translateX(-17px) rotate(10.6deg);
+        }
+    }
 </style>

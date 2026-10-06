@@ -98,6 +98,7 @@ h1 {
 
 [id*="oneko"] {
     background-image: url('./assets/fox.png') !important;
+    z-index: 100;
 }
 
 .container {
@@ -154,7 +155,25 @@ h1 {
     border: @cardborder;
     border-image: @cardborderimage;
     overflow: visible;
-    position: relative
+    position: relative;
+}
+
+.thin-card-tab {
+    background: @base;
+    background-size: @cardbgsize;
+    border-radius: 0;
+    padding: 1rem;
+    padding-bottom: 0;
+    // box-shadow: @cardshadow;
+    border: @cardborder;
+    border-bottom: none;
+    border-image: @cardborderimage;
+    overflow: visible;
+    position: relative;
+
+    .section-title {
+        margin-bottom: 0px !important;
+    }
 }
 
 .sections-row {

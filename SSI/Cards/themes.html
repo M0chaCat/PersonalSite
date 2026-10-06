@@ -1,14 +1,19 @@
-<div class="thin-card themes-section" id="themes">
-    <div class="section-title"><img src="/assets/brush.png" height="14" width="16">
-        <h3 class="hover-text">themes!!</h3>
+<section class="thin-card-seperated themes-section" id="themes">
+    <div class="thin-card-tab">
+        <div class="section-title"><img src="/assets/brush.png" height="14" width="16">
+            <h3 class="hover-text">themes!!</h3>
+        </div>
     </div>
-    <div id="theme-buttons">
-        <a id="mochabutton" onclick="setTheme('mocha')"><img id="mochabutton" src="/assets/mocha-button.png"></a>
-        <a id="okcbutton" onclick="setTheme('okcomputer')"><img id="okcbutton" src="/assets/okcomputer-button.png"></a>
-        <a id="glenbutton" onclick="setTheme('glen')"><img id="glenbutton" src="/assets/glen-button.png"></a>
-        <a id="hyprbutton" onclick="setTheme('hypr')"><img id="glenbutton" src="/assets/hypr-button.png"></a>
-        <a id="wellsoonbutton" onclick="setTheme('wellsoon')"><img id="wellsoonbutton" src="/assets/wellsoon-button.png"></a>
-        <!--<a id="snowbutton" onclick="setTheme('snow')"><img id="snowbutton" src="/assets/snow-button.png"></a> dont use!! is gross and unfinished!!!!!!!!!!-->
+
+    <div>
+        <div class="thin-card tab-subject" id="theme-buttons">
+            <a id="mochabutton" onclick="setTheme('mocha', true)"><img id="mochabutton" src="/assets/mocha-button.png"></a>
+            <a id="okcbutton" onclick="setTheme('okcomputer')"><img id="okcbutton" src="/assets/okcomputer-button.png"></a>
+            <a id="glenbutton" onclick="setTheme('glen')"><img id="glenbutton" src="/assets/glen-button.png"></a>
+            <a id="hyprbutton" onclick="setTheme('hypr', true)"><img id="glenbutton" src="/assets/hypr-button.png"></a>
+            <a id="wellsoonbutton" onclick="setTheme('wellsoon')"><img id="wellsoonbutton" src="/assets/wellsoon-button.png"></a>
+            <!--<a id="snowbutton" onclick="setTheme('snow')"><img id="snowbutton" src="/assets/snow-button.png"></a> dont use!! is gross and unfinished!!!!!!!!!!-->
+        </div>
     </div>
 
     <style type="text/less">
@@ -23,5 +28,9 @@
                 height: 31px;
             }
         }
+
+        #themes .tab-subject {
+            border-top: none;
+        }
     </style>
-</div>
+</section>

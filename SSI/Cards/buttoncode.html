@@ -1,34 +1,38 @@
-<div class="thin-card" id="buttoncode">
-    <div class="section-title"><img src="/assets/button.png" height="11" width="22">
-        <h3 class="hover-text">ma button!!</h3>
-    </div>
-
-    <ul class="rules-list">
-        <pre class="code">
-            &lt;a href=&quot;https://plushiekitty.party&quot;&gt;&lt;img
-            src=&quot;https://plushiekitty.party/button.gif&quot;
-            width=&quot;88px&quot;
-            height=&quot;31px&quot;
-            style=&quot;image-rendering: pixelated&quot;
-            title=&quot;feel free to hotlink!&quot;&gt;&lt;/a&gt;
-        </pre>
-    </ul>
-    <div style="margin-top: 1rem; display: flex; justify-content: center; height: 31px; ">
-        <a href="https://plushiekitty.party"><img src="https://plushiekitty.party/button.gif" width="88" height="31"
-                style="image-rendering: pixelated"></a>
-    </div>
-
-    <span style="margin-top:5px; text-align: center; display:block">DO hotlink my button! <span style="cursor:pointer"
-            onclick="document.getElementById('why-hotlink').hidden = !document.getElementById('why-hotlink').hidden">[?]</span>
-        <div id="why-hotlink" style="font-size:12px" hidden="">
-            <br>
-            <span>
-                You might see people saying that hotlinking is bad.<br>
-                But the issues discussed there do not apply to my site, I have endless bandwidth.<br>
-                I want to be able to change my button any time I want, without having to ask people to change it.<br>
-            </span>
+<section class="thin-card-seperated" id="buttoncode">
+    <div class="thin-card-tab">
+        <div class="section-title"><img src="/assets/button.png" height="11" width="22">
+            <h3 class="hover-text">ma button!!</h3>
         </div>
-    </span>
+    </div>
+
+    <div class="thin-card tab-subject">
+        <ul class="rules-list">
+            <pre class="code">
+                &lt;a href=&quot;https://plushiekitty.party&quot;&gt;&lt;img
+                src=&quot;https://plushiekitty.party/button.gif&quot;
+                width=&quot;88px&quot;
+                height=&quot;31px&quot;
+                style=&quot;image-rendering: pixelated&quot;
+                title=&quot;feel free to hotlink!&quot;&gt;&lt;/a&gt;
+            </pre>
+        </ul>
+        <div style="margin-top: 1rem; display: flex; justify-content: center; height: 31px; ">
+            <a href="https://plushiekitty.party"><img src="https://plushiekitty.party/button.gif" width="88" height="31"
+                    style="image-rendering: pixelated"></a>
+        </div>
+
+        <span style="margin-top:5px; text-align: center; display:block">DO hotlink my button! <span style="cursor:pointer"
+                onclick="document.getElementById('why-hotlink').hidden = !document.getElementById('why-hotlink').hidden">[?]</span>
+            <div id="why-hotlink" style="font-size:12px" hidden="">
+                <br>
+                <span>
+                    You might see people saying that hotlinking is bad.<br>
+                    But the issues discussed there do not apply to my site, I have endless bandwidth.<br>
+                    I want to be able to change my button any time I want, without having to ask people to change it.<br>
+                </span>
+            </div>
+        </span>
+</section>
 
     <style type="text/less">
         .code {
@@ -40,5 +44,9 @@
             font-family: monospace;
             color: var(--text);
         }
+
+        #buttoncode .tab-subject {
+            border-top: none;
+        }
     </style>
-</div>
+</section>

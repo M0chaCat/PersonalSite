@@ -1,36 +1,46 @@
-<div class="thin-card now-playing-game" id="now-playing-game">
-    <div class="section-title"><img src="/assets/heart.png" height="16" width="17.5">
-        <h3 class="hover-text">wat i am playing rn!!</h3>
+<section class="thin-card-seperated" id="now-playing-game">
+    <div class="thin-card-tab">
+        <div class="section-title"><img src="/assets/heart.png" height="16" width="17.5">
+            <h3 class="hover-text">wat i am playing rn!!</h3>
+        </div>
     </div>
 
-    <div class="game">
-        <img id="game-img" src="/assets/placeholder-albumart.png" alt="Album art">
+    <div class="game thin-card tab-subject">
+        <div id="game">
+            <img id="game-img" src="/assets/placeholder-albumart.png" alt="Game art">
 
-        <div class="game-info">
-            <div id="game-title" class="game-title">Loading...</div>
+            <div id="game-info">
+                <div id="game-title">Loading...</div>
+            </div>
         </div>
     </div>
 
     <style type="text/less">
-        .now-playing-game .game {
-            display: flex;
-            gap: var(--halfgap);
-            align-items: center;
-
-            img {
-                width: 90px;
-                aspect-ratio: 616 / 353;
-                object-fit: cover;
+        #now-playing-game {
+            .tab-subject {
+                border-top: none;
             }
 
-            .game-info {
+            #game {
                 display: flex;
-                flex-direction: column;
-            }
+                gap: var(--halfgap);
+                align-items: center;
 
-            .game-title {
-                font-weight: bold;
+                img {
+                    width: 90px;
+                    aspect-ratio: 616 / 353;
+                    object-fit: cover;
+                }
+
+                #game-info {
+                    display: flex;
+                    flex-direction: column;
+                }
+
+                #game-title {
+                    font-weight: bold;
+                }
             }
         }
     </style>
-</div>
+</section>
