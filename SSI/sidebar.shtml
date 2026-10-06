@@ -150,7 +150,7 @@
         }
     }
 
-    body[data-theme="mocha"] {
+    body[data-theme="mocha"][data-tabbed="true"]  {
         #mysocials {
             .thin-card {
                 order: 1;
@@ -226,7 +226,7 @@
         }
     }
 
-    body[data-theme="hypr"] {
+    body[data-theme="hypr"][data-tabbed="true"] {
         .thin-card-tab {
             transform: translateY(2.5px) !important;
         }
