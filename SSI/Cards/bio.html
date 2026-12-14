@@ -5,10 +5,21 @@
                 <img src="./assets/blinkiesCafe-5f.gif" width="300" height="40" alt="catgender flag with mocha! meoww!!"
                     style="image-rendering: pixelated;">
                 <article>
+                    <div id="thinky-bubble" style="display: none;"> <!-- not ready :< -->
+                        <div id="bubble-outer">
+                            <span id="bubble-inner">
+                                <div id="bubble-text">
+                                    <div id="status" class="hover-text">ima kitycat,,,</div>
+                                </div>
+                            </span>
+                        </div>
+                    </div>
+
                     <div class="profile-pic-div">
                         <img src="./assets/pfps/pfp1.png" alt="My Profile Picture :3" class="profile-pic"
                             id="profile-pic">
                     </div>
+
                     <div>
                         <h1 class="hover-text">hewwo!!</h1>
                     </div>
@@ -17,7 +28,7 @@
                         <p class="bio">Im known as Mocha, 0, and 󱥢󱥍󱦗󱥜󱤦, and a few other
                             names :3</p>
 
-                        <p class="bio" style="font-size: 14px; margin-top: -10px; color:var(--subtext1)">I havent really
+                        <p class="bio" style="font-size: 14px; margin-top: -10px; color: var(--subtext1)">I havent really
                             decided on a name so
                             i
                             go by a good few.
@@ -150,6 +161,58 @@
 
                 span {
                     display: inline;
+                }
+            }
+
+            #thinky-bubble {
+                position: relative;
+                width: fit-content;
+                height: fit-content;
+                z-index: 20;
+                left: 425px;
+                top: 110px;
+
+                #bubble-text {
+                    position: relative;
+                    border: 1px solid var(--surface1);
+                    max-height: 35px;
+
+                    #status {
+                        position: relative;
+                        padding-left: 5px;
+                        padding-right: 5px;
+                        padding-top: 3px;
+                        padding-bottom: 3px;
+                        background: var(--surface0);
+                        z-index: 15;
+                    }
+                }
+
+                #bubble-outer:before {
+                    background: var(--surface0);
+                    border: 1px solid var(--surface1);
+                    border-radius: 0%;
+                    content: "";
+                    height: 20px;
+                    inset-inline-start: 10px;
+                    position: absolute;
+                    top: -8px;
+                    width: 20px;
+                    z-index: 11;
+                }
+
+                #bubble-outer:after {
+                    background: var(--surface0);
+                    border: 1px solid var(--surface1);
+                    border-radius: 0%;
+                    content: "";
+                    height: 10px;
+                    inset-inline-start: -3px;
+                    position: absolute;
+                    top: -15px;
+                    left: -4px;
+                    width: 10px;
+                    z-index: 12;
                 }
             }
 

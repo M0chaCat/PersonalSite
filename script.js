@@ -8,7 +8,8 @@ import {
 import {
   updateNowPlaying,
   updateNowPlayingGame,
-  updateContributions
+  updateContributions,
+  updateStatus
 } from "./Scripts/game-music-github.js";
 
 function makeUrl(host) {
@@ -80,6 +81,7 @@ window.addEventListener("load", () => {
   updateNowPlayingGame(makeUrl);
   updateNowPlaying(makeUrl);
   updateContributions(makeUrl);
+  updateStatus(makeUrl);
 });
 
 Promise.resolve(userHasNyaNet).then((hasNyaNet) => {

@@ -60,6 +60,25 @@ export async function updateNowPlayingGame(makeUrl) {
   }
 }
 
+export async function updateStatus(makeUrl) {
+  try {
+    const res = await fetch(
+      "https://api.plushiekitty.party/discord.php/user/808802000224518264"
+    );
+
+    const data = await res.json();
+
+    const yapzone = document.getElementById("status");
+
+    yapzone.textContent = data.user.customStatus.state;
+  } catch (err) {
+    console.error("Status fetch failed:", err);
+
+    document.getElementById("status").textContent =
+      "Failed to load status D:";
+  }
+}
+
 export async function updateNowPlaying(makeUrl) {
   const nowPlaying = document.getElementById("now-playing");
 
@@ -74,7 +93,7 @@ export async function updateNowPlaying(makeUrl) {
   if (!title || !artist || !time || !img) return;
 
   const res = await fetch(
-    makeUrl("api.plushiekitty.party/now-playing.php"),
+    makeUrl("api.plushiekitty.party/now-playing-new.php"),
     { cache: "no-store" }
   );
 
